@@ -1,0 +1,22 @@
+Casa Viva — demo de imobiliária fictícia (Portugal) com uma casa 3D interativa.
+
+Ver online: https://casa-viva-demo.pages.dev/
+Ver local:  python3 -m http.server 8765   (nesta pasta)  e abrir http://127.0.0.1:8765/
+
+A casa em destaque, «Casa da Encosta» (Braga), é uma interpretação original
+inspirada na Casa Bom Jesus II, de Eduardo Souto de Moura (Braga, 2007),
+obra citada no Prémio Pritzker 2011 pelo betão de banda subtil.
+Não é uma reprodução do projecto nem das fotografias originais.
+A planta, os volumes em socalcos e os materiais (betão de cofragem, madeira,
+vidro, terraços e piscina) foram redesenhados para esta demonstração.
+
+Arraste para orbitar a casa. Toque numa divisão (ou no pin) para entrar.
+Setas para mudar de divisão, «Vista geral» para sair, «Noite» para o modo nocturno.
+O botão do WhatsApp usa o número de exemplo 351 910 000 000 (fictício)
+e pré-preenche a divisão escolhida («Quero visitar esta casa – sala»).
+
+Tecnologia: HTML/CSS + JS próprio, Three.js 0.187 empacotado em js/app.js (sem CDN).
+Materiais PBR e texturas gerados no aparelho; IBL a partir de um céu procedural.
+A qualidade (lite / medium / high) ajusta-se automaticamente ao dispositivo.
+Código-fonte: src/app.js e src/tex.js (js/app.js inclui o Three.js já empacotado).
+Esta página é uma demonstração — casas, preços, moradas e WhatsApp são inventados.

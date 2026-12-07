@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-PT" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Torre Alva · Demonstração conceptual MJ Design</title>
+<meta name="description" content="Demonstração conceptual de um website para um empreendimento residencial fictício, com explorador interativo de pisos. Criado pela MJ Design.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0f15">
+<meta property="og:title" content="Torre Alva · Demonstração MJ Design">
+<meta property="og:description" content="Empreendimento fictício: passe pela torre, escolha um piso e veja a planta.">
+<meta property="og:image" content="/img/hero-960.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f15'/%3E%3Crect x='24' y='10' width='16' height='44' fill='none' stroke='%238ccaff' stroke-width='3'/%3E%3Cpath d='M24 22h16M24 32h16M24 42h16' stroke='%238ccaff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/italiana-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/img/hero-960.webp" imagesrcset="/img/hero-m-600.webp 600w, /img/hero-960.webp 960w, /img/hero-1920.webp 1920w" imagesizes="100vw">
+<link rel="stylesheet" href="/style.css?v=3">
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="demo-bar" role="note">
+  <span><b>Demonstração conceptual — MJ Design</b><span class="hide-s"> · Empreendimento fictício · Imagens geradas por IA</span></span>
+  <a href="https://mjdesign-site.pages.dev/" rel="noopener">Ver a MJ Design</a>
+</div>
+
+<header class="hdr" id="topo">
+  <a class="logo" href="#topo" aria-label="Torre Alva, início">
+    <svg viewBox="0 0 24 32" aria-hidden="true"><rect x="5" y="1.5" width="14" height="29" rx="1"/><path d="M5 9h14M5 15h14M5 21h14"/></svg>
+    <span>Torre Alva<small>Residências</small></span>
+  </a>
+  <nav aria-label="Principal">
+    <a href="#explorar">Explorar</a><a href="#localizacao">Localização</a><a href="#comodidades">Comodidades</a><a href="#galeria">Galeria</a>
+  </nav>
+  <a class="btn btn-s" href="#visita">Marcar visita</a>
+</header>
+
+<main id="conteudo">
+<section class="hero">
+  <picture>
+    <source media="(max-width: 700px)" srcset="/img/hero-m-600.webp">
+    <img class="hero-bg" src="/img/hero-960.webp" srcset="/img/hero-960.webp 960w, /img/hero-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Torre residencial branca com varandas horizontais junto a um rio, ao anoitecer" fetchpriority="high">
+  </picture>
+  <div class="hero-in">
+    <p class="kicker">Lisboa · Frente ribeirinha · 18 pisos</p>
+    <h1>Uma casa por piso.<br><em>O rio inteiro à janela.</em></h1>
+    <p class="lead">Dezoito apartamentos, um em cada andar, com varanda a toda a largura. Passe pela torre, escolha o piso e veja a casa por dentro.</p>
+    <div class="hero-btns">
+      <a class="btn" href="#explorar">Explorar a torre</a>
+      <a class="btn btn-ghost" href="#visita">Marcar visita</a>
+    </div>
+  </div>
+</section>
+
+<section class="explorer sec" id="explorar" aria-labelledby="exp-h">
+  <div class="exp-intro">
+    <p class="kicker">Explorador de pisos</p>
+    <h2 id="exp-h">Escolha o seu <em>andar.</em></h2>
+    <p class="muted hint-desk">Passe o rato pela fachada. Clique num piso para ver a planta e os acabamentos.</p>
+    <p class="muted hint-touch">Toque num piso, ou mantenha o dedo na torre e arraste. Toque em «Ver piso» para abrir.</p>
+    <p class="muted hint-kbd">Com o teclado: setas para mudar de piso, Enter para abrir.</p>
+    <ul class="legend" aria-label="Legenda">
+      <li><i class="st st-disponivel"></i>Disponível</li>
+      <li><i class="st st-reservado"></i>Reservado</li>
+      <li><i class="st st-vendido"></i>Vendido</li>
+    </ul>
+  </div>
+
+  <div class="exp-stage-wrap">
+    <div class="stage" id="stage" tabindex="0" role="slider" aria-label="Piso da torre" aria-valuemin="1" aria-valuemax="18" aria-valuenow="12" aria-valuetext="Piso 12">
+      <img id="torre" src="/img/torre-480.webp" srcset="/img/torre-480.webp 480w, /img/torre-960.webp 960w" sizes="(max-width: 700px) 50vw, 360px" width="480" height="1210" alt="Fachada frontal da Torre Alva com 18 pisos de varandas e átrio envidraçado" draggable="false">
+      <div class="band" id="band" aria-hidden="true"></div>
+      <ol class="ticks" id="ticks" aria-hidden="true"></ol>
+    </div>
+  </div>
+
+  <div class="panel" id="panel" aria-live="polite">
+    <p class="p-label">Piso</p>
+    <p class="p-num"><span id="pNum">12</span><span class="p-of">/18</span></p>
+    <dl class="p-data">
+      <div><dt>Tipologia</dt><dd id="pTip">T4</dd></div>
+      <div><dt>Área</dt><dd><span id="pArea">208</span> m²</dd></div>
+      <div><dt>Quartos</dt><dd id="pQ">4</dd></div>
+      <div><dt>WC</dt><dd id="pWc">3</dd></div>
+      <div class="p-price"><dt>Preço</dt><dd id="pPreco">1 220 000 €</dd></div>
+      <div><dt>Estado</dt><dd><span class="badge" id="pEstado">Disponível</span></dd></div>
+    </dl>
+    <div class="p-btns">
+      <button class="btn" type="button" id="openFloor">Ver piso</button>
+      <div class="p-step">
+        <button type="button" class="ic" id="up" aria-label="Piso acima">▲</button>
+        <button type="button" class="ic" id="down" aria-label="Piso abaixo">▼</button>
+      </div>
+    </div>
+  </div>
+  <svg class="link" id="link" aria-hidden="true"><path id="linkPath"/><circle id="linkDot" r="3.5"/></svg>
+</section>
+
+<section class="sec loc" id="localizacao" aria-labelledby="loc-h">
+  <div class="loc-txt r">
+    <p class="kicker">Localização</p>
+    <h2 id="loc-h">Entre o rio <em>e a cidade.</em></h2>
+    <p>A Torre Alva fica na frente ribeirinha oriental de Lisboa, junto ao passeio à beira-rio. Tudo o que precisa no dia a dia fica perto, a pé ou de transporte.</p>
+    <ul class="dist">
+      <li><span>Passeio ribeirinho</span><b>2 min a pé</b></li>
+      <li><span>Metro</span><b>7 min a pé</b></li>
+      <li><span>Escolas e creches</span><b>10 min a pé</b></li>
+      <li><span>Centro da cidade</span><b>15 min de carro</b></li>
+      <li><span>Aeroporto</span><b>12 min de carro</b></li>
+    </ul>
+    <p class="note">Empreendimento e localização fictícios. Mapa e distâncias meramente ilustrativos.</p>
+  </div>
+  <figure class="map r" aria-label="Mapa ilustrativo">
+    <svg viewBox="0 0 600 440" role="img" aria-labelledby="mapT"><title id="mapT">Mapa ilustrativo: a torre junto ao rio, com metro, escola e jardim à volta</title>
+      <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(255,255,255,.05)"/></pattern></defs>
+      <rect width="600" height="440" fill="#10161f"/><rect width="600" height="440" fill="url(#grid)"/>
+      <path d="M0 330 C120 300 220 360 330 320 S520 250 600 270 V440 H0Z" fill="#14324a"/>
+      <path d="M0 330 C120 300 220 360 330 320 S520 250 600 270" fill="none" stroke="#8ccaff" stroke-opacity=".5" stroke-width="2"/>
+      <path d="M40 300 C160 270 240 330 340 292 S520 225 600 240" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+      <path d="M0 120 H600 M180 0 V300 M420 0 V250 M0 210 H600" stroke="rgba(255,255,255,.12)" stroke-width="10"/>
+      <rect x="470" y="40" width="100" height="70" rx="10" fill="#1a2a22"/><text x="520" y="80" text-anchor="middle" class="mt">Jardim</text>
+      <circle cx="180" cy="120" r="12" fill="#0b0f15" stroke="#e8c79a" stroke-width="3"/><text x="180" y="98" text-anchor="middle" class="mt">Metro</text>
+      <rect x="60" y="150" width="70" height="40" rx="6" fill="#1b2230"/><text x="95" y="175" text-anchor="middle" class="mt">Escola</text>
+      <g class="pin"><circle cx="330" cy="262" r="34" fill="#8ccaff" fill-opacity=".14"/><circle cx="330" cy="262" r="9" fill="#8ccaff"/></g>
+      <text x="330" y="226" text-anchor="middle" class="mt mt-b">Torre Alva</text>
+      <text x="120" y="400" class="mt mt-i">Rio</text>
+    </svg>
+  </figure>
+</section>
+
+<section class="sec amen" id="comodidades" aria-labelledby="am-h">
+  <div class="sec-head r">
+    <p class="kicker">Comodidades</p>
+    <h2 id="am-h">Espaços comuns <em>pensados para ficar.</em></h2>
+  </div>
+  <div class="am-grid">
+    <article class="am-card r"><img src="/img/piscina-600.webp" srcset="/img/piscina-600.webp 600w, /img/piscina-1152.webp 1152w" sizes="(min-width:900px) 34vw, 92vw" width="1152" height="864" alt="Piscina infinita no topo do edifício ao pôr do sol, com vista para o rio" loading="lazy" decoding="async"><div><h3>Piscina no terraço</h3><p>Piscina infinita no último piso, com solário e vista para o rio. Exclusiva para residentes.</p></div></article>
+    <article class="am-card r"><img src="/img/lobby-600.webp" srcset="/img/lobby-600.webp 600w, /img/lobby-1152.webp 1152w" sizes="(min-width:900px) 34vw, 92vw" width="1152" height="864" alt="Átrio de entrada em pedra clara com teto de madeira e uma oliveira" loading="lazy" decoding="async"><div><h3>Átrio com receção</h3><p>Entrada em pé-direito duplo, em pedra e madeira, com receção e zona de encomendas.</p></div></article>
+    <article class="am-card r"><img src="/img/gym-600.webp" srcset="/img/gym-600.webp 600w, /img/gym-1152.webp 1152w" sizes="(min-width:900px) 34vw, 92vw" width="1152" height="864" alt="Ginásio com passadeiras junto a janelas largas com vista para o rio" loading="lazy" decoding="async"><div><h3>Ginásio privado</h3><p>Sala de treino com luz natural, aberta aos residentes todos os dias.</p></div></article>
+  </div>
+  <ul class="am-list r">
+    <li>Estacionamento em cave, 2 lugares por casa</li>
+    <li>Carregamento para veículos elétricos</li>
+    <li>Arrecadação individual</li>
+    <li>Bicicletário e lavagem de bicicletas</li>
+  </ul>
+</section>
+
+<section class="sec gal" id="galeria" aria-labelledby="gal-h">
+  <div class="sec-head r">
+    <p class="kicker">Galeria</p>
+    <h2 id="gal-h">Luz, pedra <em>e madeira.</em></h2>
+  </div>
+  <div class="gal-grid" id="galGrid"></div>
+  <p class="note">Imagens ilustrativas geradas por IA, para efeitos de demonstração.</p>
+</section>
+
+<section class="sec visit" id="visita" aria-labelledby="vis-h">
+  <div class="vis-txt r">
+    <p class="kicker">Visita</p>
+    <h2 id="vis-h">Venha ver <em>o seu piso.</em></h2>
+    <p>Deixe os seus dados e o piso que lhe interessa. A equipa comercial entra em contacto para combinar uma visita ao apartamento modelo.</p>
+    <p class="note">Este formulário faz parte de uma demonstração: nada é enviado.</p>
+  </div>
+  <form class="form r" id="form" novalidate>
+    <div class="f2">
+      <label>Nome<input name="nome" autocomplete="name" required minlength="2"><span class="err" aria-live="polite"></span></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required><span class="err" aria-live="polite"></span></label>
+    </div>
+    <div class="f2">
+      <label><span>Telefone <small>(opcional)</small></span><input name="tel" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9 +]{9,16}"><span class="err" aria-live="polite"></span></label>
+      <label>Piso de interesse<select name="piso" id="fPiso"><option value="">Ainda não sei</option></select><span class="err"></span></label>
+    </div>
+    <label><span>Mensagem <small>(opcional)</small></span><textarea name="msg" rows="3"></textarea></label>
+    <label class="chk"><input type="checkbox" name="ok" required><span>Aceito ser contactado sobre este pedido.</span><span class="err" aria-live="polite"></span></label>
+    <button class="btn" type="submit">Pedir visita</button>
+    <p class="f-ok" id="fOk" role="status" tabindex="-1" hidden><b>Isto é uma demonstração.</b> O formulário foi validado, mas nenhum pedido foi enviado. Num website real, chegaria por email à equipa comercial.</p>
+  </form>
+</section>
+</main>
+
+<footer class="ftr">
+  <p><b>Torre Alva</b> é um empreendimento fictício. Dados, preços, plantas e imagens servem apenas para demonstração.</p>
+  <p>Website conceptual criado pela <a href="https://mjdesign-site.pages.dev/" rel="noopener">MJ Design</a>.</p>
+</footer>
+
+<a class="wa" href="https://wa.me/351924315494?text=Vi%20a%20demo%20da%20imobili%C3%A1ria" target="_blank" rel="noopener" aria-label="Quero um site assim: falar com a MJ Design no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.5 4.9 2 .9 2.8.9 3.8.8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4Z"/></svg>
+  <span>Quero um site assim</span>
+</a>
+
+<div class="fv" id="fv" role="dialog" aria-modal="true" aria-labelledby="fvTitle" hidden>
+  <div class="fv-in">
+    <header class="fv-hdr">
+      <div>
+        <p class="kicker" id="fvKicker">Piso 12 de 18</p>
+        <h2 id="fvTitle">T4 · 208 m²</h2>
+      </div>
+      <div class="fv-nav">
+        <button type="button" class="ic" id="fvPrev" aria-label="Piso abaixo">▼</button>
+        <button type="button" class="ic" id="fvNext" aria-label="Piso acima">▲</button>
+        <button type="button" class="ic fv-x" id="fvClose" aria-label="Fechar e voltar à torre">✕</button>
+      </div>
+    </header>
+    <div class="vtabs" role="tablist" aria-label="Modo de visualização">
+      <button type="button" role="tab" id="vTour" aria-controls="paneTour" aria-selected="true">Tour 3D</button>
+      <button type="button" role="tab" id="vPlan" aria-controls="panePlan" aria-selected="false">Planta e fotos</button>
+      <p class="t3-note" id="t3Note"></p>
+    </div>
+    <section id="paneTour" role="tabpanel" aria-labelledby="vTour" aria-label="Tour 3D do apartamento">
+      <div class="t3-stage" id="t3Stage">
+        <div class="t3-view" id="t3View"></div>
+        <div class="t3-load" id="t3Load"><span></span>A construir a maquete…</div>
+        <div class="t3-flash" id="t3Flash" aria-hidden="true"></div>
+        <div class="t3-card" id="t3Card" aria-live="polite" hidden></div>
+        <div class="t3-ctrl">
+          <button type="button" class="t3b" id="t3Over" hidden>Maquete</button>
+          <button type="button" class="t3b t3-enter" id="t3Enter">Entrar<span class="hide-s"> no apartamento</span></button>
+          <button type="button" class="ic" id="t3Prev" aria-label="Divisão anterior">◀</button>
+          <button type="button" class="ic" id="t3Play" aria-label="Pausa">❚❚</button>
+          <button type="button" class="ic" id="t3Next" aria-label="Divisão seguinte">▶</button>
+          <span class="t3-room" id="t3Room" aria-live="polite"></span>
+        </div>
+        <p class="t3-hint"><span class="hint-desk">Arraste para olhar à volta · W A S D para andar</span><span class="hint-touch">Arraste para olhar à volta</span></p>
+      </div>
+      <p class="t3-disc">Modelo 3D simplificado e ilustrativo, gerado a partir da planta. Mobiliário e acabamentos indicativos.</p>
+    </section>
+    <section id="panePlan" role="tabpanel" aria-labelledby="vPlan" hidden>
+      <figure class="plan"><div id="plan"></div><figcaption>Planta ilustrativa · não à escala</figcaption></figure>
+      <div class="rooms">
+        <div class="tabs" role="tablist" aria-label="Divisões" id="tabs"></div>
+        <div class="room" id="room" role="tabpanel"></div>
+      </div>
+    </section>
+    <div class="fv-info">
+      <dl class="fv-data" id="fvData"></dl>
+      <a class="btn" href="#visita" id="fvVisit">Pedir visita a este piso</a>
+    </div>
+  </div>
+</div>
+
+<dialog class="lb" id="lb" aria-label="Imagem ampliada"><img id="lbImg" alt=""><button type="button" class="ic lb-x" id="lbX" aria-label="Fechar">✕</button></dialog>
+
+<script src="/js/app.js?v=4" defer></script>
+</body>
+</html>

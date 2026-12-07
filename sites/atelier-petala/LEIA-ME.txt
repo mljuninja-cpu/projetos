@@ -1,0 +1,10 @@
+Atelier Pétala — V2 imersiva (demo fictícia, Lisboa).
+
+Ver online: https://atelier-petala-demo.pages.dev/
+Ver local:  python3 -m http.server 8765   (nesta pasta)  e abrir http://127.0.0.1:8765/
+            (não abrir index.html com duplo clique: algumas coisas precisam de servidor)
+
+Tecnologia: HTML + CSS + JS próprio (js/app.js) + GSAP e ScrollTrigger (js/, licença gratuita da GSAP)
+            + Lenis (smooth scroll, só carrega em computador com rato).
+Código-fonte do js/app.js: src/app.src.js (versão legível; js/app.js está minificado).
+Fotografias: Unsplash e Pexels (licença livre), exemplos. Morada, horário e WhatsApp são fictícios.
