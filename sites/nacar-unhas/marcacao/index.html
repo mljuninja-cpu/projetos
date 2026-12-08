@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcação · Nácar Nail Studio (demonstração)</title>
+<meta name="description" content="Formulário de pedido de marcação com validação. Demonstração conceptual da MJ design.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6f0ea">
+<meta property="og:title" content="Marcação · Nácar Nail Studio (demonstração)">
+<meta property="og:description" content="Formulário de pedido de marcação com validação. Demonstração conceptual da MJ design.">
+<meta property="og:image" content="/img/studio-960.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23f6f0ea'/%3E%3Cellipse cx='32' cy='30' rx='11' ry='16' fill='%23b77f86'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/italiana-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=1">
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="demo-bar" role="note"><span><b>Demonstração conceptual — MJ Design</b><span class="hide-s"> · Negócio fictício · Exemplo do plano Business</span></span><a href="https://mjdesign-site.pages.dev/" rel="noopener">Ver a MJ design</a></div>
+<header class="hdr">
+  <a class="logo" href="/" aria-label="Nácar Nail Studio, início"><span class="logo-n">Nácar</span><span class="logo-s">nail studio</span></a>
+  <nav class="nav" id="nav" aria-label="Principal"><a href="/">Início</a><a href="/servicos/">Serviços e preços</a><a href="/galeria/">Galeria</a><a href="/sobre/">Sobre</a><a href="/marcacao/" aria-current="page">Marcação</a></nav>
+  <a class="btn btn-dark btn-s hdr-cta" href="/marcacao/">Marcar</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span></span><span></span></button>
+</header>
+<main id="conteudo">
+<section class="page-hero"><p class="kicker r">Marcação</p><h1 class="r">Reserva o teu <em>momento</em>.</h1><p class="lead r">Envia o pedido e confirmamos a hora contigo. Também podes falar connosco pelo WhatsApp.</p></section>
+<section class="book">
+<form class="form r" id="book" novalidate>
+  <div class="demo-note" role="note"><b>Formulário de demonstração.</b> Funciona e valida os campos, mas não envia nada. No site real, os pedidos chegam ao email ou ao WhatsApp do estúdio.</div>
+  <div class="f2">
+    <div class="field"><label for="f-nome">Nome *</label><input id="f-nome" name="nome" autocomplete="name" required><p class="err" id="e-nome"></p></div>
+    <div class="field"><label for="f-tel">Telemóvel *</label><input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="9xx xxx xxx" required><p class="err" id="e-tel"></p></div>
+  </div>
+  <div class="field"><label for="f-email">Email <span class="opt">(opcional)</span></label><input id="f-email" name="email" type="email" autocomplete="email"><p class="err" id="e-email"></p></div>
+  <div class="field"><label for="f-serv">Serviço *</label><select id="f-serv" name="servico" required><option value="">Escolhe um serviço</option><option>Manicure clássica</option><option>Verniz gel</option><option>Remoção de gel</option><option>Extensão em gel</option><option>Manutenção</option><option>Reparação de unha</option><option>French refinado</option><option>Detalhe minimalista</option><option>Chrome / pérola</option><option>Pedicure spa</option><option>Verniz gel nos pés</option></select><p class="err" id="e-serv"></p></div>
+  <div class="f2">
+    <div class="field"><label for="f-data">Dia preferido *</label><input id="f-data" name="data" type="date" required><p class="err" id="e-data"></p></div>
+    <fieldset class="field"><legend>Período *</legend><div class="chips"><label><input type="radio" name="periodo" value="Manhã" required><span>Manhã</span></label><label><input type="radio" name="periodo" value="Tarde"><span>Tarde</span></label><label><input type="radio" name="periodo" value="Fim do dia"><span>Fim do dia</span></label></div><p class="err" id="e-periodo"></p></fieldset>
+  </div>
+  <div class="field"><label for="f-msg">Notas <span class="opt">(opcional)</span></label><textarea id="f-msg" name="notas" rows="4" placeholder="Ex.: quero remover o gel antigo, tenho uma referência de cor…"></textarea></div>
+  <label class="check"><input type="checkbox" id="f-ok" required><span>Aceito que os meus dados sejam usados para responder a este pedido.</span></label><p class="err" id="e-ok"></p>
+  <button class="btn btn-dark btn-full" type="submit">Pedir marcação</button>
+  <div class="result" id="result" role="status" aria-live="polite" tabindex="-1"></div>
+</form>
+<aside class="book-side r">
+  <h2>Preferes falar já?</h2><p>No site real este botão abre o WhatsApp do estúdio com a mensagem pronta.</p>
+  <a class="btn btn-wa" href="https://wa.me/351924315494?text=Ol%C3%A1!%20Vi%20a%20demo%20do%20N%C3%A1car%20Nail%20Studio%20(plano%20Business)%20e%20quero%20um%20site%20assim." target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg><span>Falar com a MJ design</span></a>
+  <p class="small">Demonstração: este botão fala com a MJ design, não com um estúdio.</p>
+  <img src="/img/pearl-600.webp" srcset="/img/pearl-600.webp 600w, /img/pearl-864.webp 864w" sizes="(min-width:900px) 30vw, 90vw" width="864" height="1152" alt="Unhas com efeito pérola sobre ranúnculos brancos" loading="lazy" decoding="async">
+</aside>
+</section>
+</main>
+<footer class="ftr">
+  <div class="ftr-top">
+    <p class="ftr-logo">Nácar<span>nail studio</span></p>
+    <nav aria-label="Rodapé"><a href="/">Início</a><a href="/servicos/">Serviços e preços</a><a href="/galeria/">Galeria</a><a href="/sobre/">Sobre</a><a href="/marcacao/">Marcação</a></nav>
+  </div>
+  <p class="ftr-demo">Demonstração conceptual criada pela <a href="https://mjdesign-site.pages.dev/" rel="noopener">MJ design</a> para mostrar o plano Business: até cinco páginas, formulário de marcação, WhatsApp e animações suaves. O estúdio, os preços e os horários são fictícios; as imagens foram geradas por IA.</p>
+</footer>
+<a class="wa-float" href="https://wa.me/351924315494?text=Ol%C3%A1!%20Vi%20a%20demo%20do%20N%C3%A1car%20Nail%20Studio%20(plano%20Business)%20e%20quero%20um%20site%20assim." target="_blank" rel="noopener" aria-label="WhatsApp da MJ design (demonstração)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg></a>
+<script src="/app.js?v=1" defer></script>
+</body>
+</html>

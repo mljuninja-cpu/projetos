@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Atelier Pétala — Flores para os dias que importam</title>
+  <meta name="description" content="Atelier Pétala — florista fictícia em Lisboa (demo). Ramos de rosas, girassóis, casamento e aniversário, encomendados por WhatsApp.">
+  <meta name="theme-color" content="#140c0e">
+  <script>
+    document.documentElement.className = 'js is-loading';
+    setTimeout(function () { if (!window.__petala) document.documentElement.classList.add('fallback'); }, 4500);
+  </script>
+  <link rel="preload" href="fonts/cormorant-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="images/hero-m.webp" media="(max-width: 759px)" fetchpriority="high">
+  <link rel="preload" as="image" href="images/hero-d.webp" media="(min-width: 760px)" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>.pre{display:none!important}.stage{height:auto;padding:0 1.25rem}.cf{position:static;display:grid;gap:1rem}.card{position:relative;left:auto;top:auto;width:100%;transform:none}.mask{clip-path:none}</style></noscript>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23140c0e'/%3E%3Ccircle cx='16' cy='12' r='4' fill='%23eab79b'/%3E%3Ccircle cx='21' cy='16' r='4' fill='%23c8717b'/%3E%3Ccircle cx='11' cy='16' r='4' fill='%23c8717b'/%3E%3Ccircle cx='13.5' cy='20.5' r='4' fill='%23a85660'/%3E%3Ccircle cx='18.5' cy='20.5' r='4' fill='%23a85660'/%3E%3Ccircle cx='16' cy='16.5' r='2.4' fill='%23f3ebe0'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#ramos">Saltar para os ramos</a>
+
+  <!-- Entrada curta: nome a surgir e abrir como cortina -->
+  <div class="pre" id="pre" aria-hidden="true">
+    <div class="pre-half pre-top"></div>
+    <div class="pre-half pre-bot"></div>
+    <div class="pre-word">
+      <small>Atelier</small>
+      <strong id="pre-name">Pétala</strong>
+      <i class="pre-line"></i>
+    </div>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-ring"><span class="cursor-label"></span></span></div>
+
+  <header class="top" id="top">
+    <a class="brand" href="#topo" data-cursor="link">Atelier Pétala</a>
+    <nav class="nav" aria-label="Secções">
+      <a href="#sobre">Atelier</a>
+      <a href="#ramos">Ramos</a>
+      <a href="#como">Encomendar</a>
+      <a href="#visitar">Visitar</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="topo" aria-label="Apresentação">
+      <div class="hero-media" id="hero-media">
+        <picture>
+          <source media="(min-width: 760px)" srcset="images/hero-d.webp" width="1800" height="1116">
+          <img class="hero-img" id="hero-img" src="images/hero-m.webp" width="960" height="1200" fetchpriority="high" decoding="async" alt="Ramo de rosas pêssego, rosas brancas, bagas e eucalipto, preso nas mãos.">
+        </picture>
+      </div>
+      <div class="hero-veil"></div>
+      <h1 class="hero-title" id="hero-title">
+        <span class="line l1" data-split="chars">Atelier</span>
+        <span class="line l2" data-split="chars">Pétala</span>
+      </h1>
+      <p class="hero-sub" id="hero-sub">Flores para os dias que importam.</p>
+      <div class="hero-meta" id="hero-meta">
+        <span>Lisboa · Demonstração</span>
+        <a class="cue" href="#sobre" data-cursor="link"><span>Deslizar</span><i></i></a>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Rosas</span><i></i><span>Girassóis</span><i></i><span>Casamento</span><i></i><span>Aniversário</span><i></i>
+        <span>Rosas</span><i></i><span>Girassóis</span><i></i><span>Casamento</span><i></i><span>Aniversário</span><i></i>
+        <span>Rosas</span><i></i><span>Girassóis</span><i></i><span>Casamento</span><i></i><span>Aniversário</span><i></i>
+        <span>Rosas</span><i></i><span>Girassóis</span><i></i><span>Casamento</span><i></i><span>Aniversário</span><i></i>
+      </div>
+    </div>
+
+    <!-- O ATELIER -->
+    <section class="mani s-cream" id="sobre">
+      <p class="eyebrow dark" data-reveal="fade">O atelier</p>
+      <p class="mani-text" data-split="scrub">Cada ramo nasce de manhã, na bancada. O que está fresco escolhe a cor; as mãos tratam do resto.</p>
+
+      <div class="collage">
+        <figure class="mask m1" data-mask>
+          <div class="mi"><img src="images/sobre.webp" width="640" height="801" loading="lazy" decoding="async" data-parallax="9" alt="Montra de uma florista, com rosas e vasos em caixotes de madeira."></div>
+        </figure>
+        <figure class="mask m2" data-mask>
+          <div class="mi"><img src="images/ramo-entardecer.webp" width="800" height="1000" loading="lazy" decoding="async" data-parallax="-12" alt="Caixa baixa com ranúnculos, cravos e eucalipto em tons de pêssego."></div>
+        </figure>
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 120 120" width="120" height="120"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#circ" startOffset="0">Atelier Pétala · Lisboa · Feito no dia · </textPath></text></svg>
+          <b></b>
+        </div>
+        <div class="collage-copy">
+          <p data-reveal="fade">O Atelier Pétala é uma florista inventada para esta demonstração: um balcão pequeno em Lisboa, ramos feitos no próprio dia e uma conversa curta no WhatsApp em vez de um carrinho de compras.</p>
+          <p data-reveal="fade">Trabalhamos com rosas de jardim, girassóis, buquês de noiva e ramos de aniversário. Se não encontrar aqui o que procura, diga — inventamos o resto juntos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- OS RAMOS — coverflow 3D -->
+    <section class="ramos" id="ramos" aria-labelledby="ramos-h">
+      <div class="rbg" aria-hidden="true">
+        <img class="rbg-a on" id="rbg-a" alt="" loading="lazy" src="images/ramo-encarnado.webp">
+        <img class="rbg-b" id="rbg-b" alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+      </div>
+      <div class="rbg-veil" aria-hidden="true"></div>
+
+      <div class="r-left">
+        <header class="rhead">
+          <p class="eyebrow" data-reveal="fade">Escolha um ramo</p>
+          <h2 id="ramos-h" data-reveal="words">Nove ramos, <em>uma escolha.</em></h2>
+        </header>
+
+        <div class="chips" role="group" aria-label="Filtrar por categoria">
+          <button type="button" class="chip is-on" data-cat="todas" aria-pressed="true" data-cursor="link">Todos</button>
+          <button type="button" class="chip" data-cat="rosas" aria-pressed="false" data-cursor="link">Rosas</button>
+          <button type="button" class="chip" data-cat="girassois" aria-pressed="false" data-cursor="link">Girassóis</button>
+          <button type="button" class="chip" data-cat="casamento" aria-pressed="false" data-cursor="link">Casamento</button>
+          <button type="button" class="chip" data-cat="aniversario" aria-pressed="false" data-cursor="link">Aniversário</button>
+        </div>
+
+        <div class="rinfo" id="rinfo">
+          <p class="r-count"><span id="r-n">02</span><i></i><span id="r-t">09</span></p>
+          <p class="r-cat" id="r-cat">Rosas</p>
+          <h3 class="r-name" id="r-name">Ramo Encarnado</h3>
+          <p class="r-desc" id="r-desc">Ramo embrulhado de rosas vermelhas e pêssego, com folhagem e bagas.</p>
+          <div class="r-row">
+            <p class="r-price"><span id="r-price">45</span><small>€</small></p>
+            <div class="r-arrows">
+              <button type="button" class="arrow" id="prev" aria-label="Ramo anterior" data-cursor="link"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+              <button type="button" class="arrow" id="next" aria-label="Ramo seguinte" data-cursor="link"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+            </div>
+          </div>
+          <a class="r-cta" id="r-cta" href="#" data-cursor="link" target="_blank" rel="noopener">
+            <span>Encomendar este ramo no WhatsApp</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="stage" id="stage" tabindex="0" role="group" aria-roledescription="carrossel" aria-label="Ramos. Use as setas do teclado, arraste ou deslize para mudar de ramo." data-cursor="drag">
+        <ul class="cf" id="cf">
+          <li class="card" data-cat="rosas" data-name="Rosa Antiga" data-price="42" data-desc="Rosas de jardim, abertas, em tons de pêssego e rosa pó." data-img="images/ramo-rosa-antiga.webp">
+            <button type="button" class="card-btn" aria-label="Rosa Antiga, 42 euros"><img src="images/ramo-rosa-antiga.webp" width="800" height="1000" alt="Rosas de jardim abertas em tons de pêssego e rosa." draggable="false" loading="lazy" decoding="async"></button><span class="card-tag" aria-hidden="true">Rosas</span><span class="card-shade"></span>
+          </li>
+          <li class="card" data-cat="rosas" data-name="Ramo Encarnado" data-price="45" data-desc="Ramo embrulhado de rosas vermelhas e pêssego, com folhagem e bagas." data-img="images/ramo-encarnado.webp">
+            <button type="button" class="card-btn" aria-label="Ramo Encarnado, 45 euros"><img src="images/ramo-encarnado.webp" width="800" height="1000" alt="Ramo de rosas vermelhas e pêssego em papel de embrulho." draggable="false" loading="lazy" decoding="async"></button><span class="card-tag" aria-hidden="true">Rosas</span><span class="card-shade"></span>
+          </li>
+          <li class="card" data-cat="rosas" data-name="Caixa ao Entardecer" data-price="48" data-desc="Caixa baixa com ranúnculos, cravos e eucalipto em tons de pêssego." data-img="images/ramo-entardecer.webp">
+            <button type="button" class="card-btn" aria-label="Caixa ao Entardecer, 48 euros"><img src="images/ramo-entardecer.webp" width="800" height="1000" alt="Caixa baixa com flores em tons de pêssego e eucalipto." draggable="false" loading="lazy" decoding="async"></button><span class="card-tag" aria-hidden="true">Rosas</span><span class="card-shade"></span>
+          </li>
+          <li class="card" data-cat="girassois" data-name="Girassóis ao Sol" data-price="32" data-desc="Maço de girassóis de haste longa, simples e luminoso." data-img="images/ramo-girassois.webp">
+            <button type="button" class="card-btn" aria-label="Girassóis ao Sol, 32 euros"><img src="images/ramo-girassois.webp" width="800" height="1000" alt="Girassol aberto contra o céu." draggable="false" loading="lazy" decoding="async"></button><span class="card-tag" aria-hidden="true">Girassóis</span><span class="card-shade"></span>
+          </li>
+          <li class="card" data-cat="girassois" data-name="Campo Amarelo" data-price="36" data-desc="Girassóis com um ar de campo, para uma mesa ou um recado curto." data-img="images/ramo-campo.webp">
+            <button type="button" class="card-btn" aria-label="Campo Amarelo, 36 euros"><img src="images/ramo-campo.webp" width="800" height="1000" alt="Girassol num campo, com fundo desfocado." draggable="false" loading="lazy" decoding="async"></button><span class="card-tag" aria-hidden="true">Girassóis</span><span class="card-shade"></span>
+          </li>
+          <li class="card" data-cat="casamento" data-name="Buquê de Noiva" data-price="128" data-desc="Buquê de rosas pêssego e gypsophila, pensado para o dia do casamento." data-img="images/ramo-noiva.webp">
+            <button type="button" class="card-btn" aria-label="Buquê de Noiva, 128 euros"><img src="images/ramo-noiva.webp" width="800" height="1000" alt="Mãos de um casal com alianças sobre um buquê de noiva." draggable="false" loading="lazy" decoding="async"></button><span class="card-tag" aria-hidden="true">Casamento</span><span class="card-shade"></span>
+          </li>
+          <li class="card" data-cat="casamento" data-name="Arranjo da Mesa" data-price="64" data-desc="Centros baixos para a mesa de convívio, em tons claros e alegres." data-img="images/ramo-mesa.webp">
+            <button type="button" class="card-btn" aria-label="Arranjo da Mesa, 64 euros"><img src="images/ramo-mesa.webp" width="800" height="1000" alt="Centros de mesa de casamento com flores rosa e amarelas." draggable="false" loading="lazy" decoding="async"></button><span class="card-tag" aria-hidden="true">Casamento</span><span class="card-shade"></span>
+          </li>
+          <li class="card" data-cat="aniversario" data-name="Festa em Pétalas" data-price="40" data-desc="Um ramo alegre, em forma de coração, para um aniversário ou um pedido de desculpa." data-img="images/ramo-festa.webp">
+            <button type="button" class="card-btn" aria-label="Festa em Pétalas, 40 euros"><img src="images/ramo-festa.webp" width="800" height="1000" alt="Duas mãos seguram flores cor-de-rosa em forma de coração." draggable="false" loading="lazy" decoding="async"></button><span class="card-tag" aria-hidden="true">Aniversário</span><span class="card-shade"></span>
+          </li>
+          <li class="card" data-cat="aniversario" data-name="Lírios do Dia" data-price="48" data-desc="Lírios vermelhos de haste limpa, para alguém que prefere um gesto direto." data-img="images/ramo-meu-dia.webp">
+            <button type="button" class="card-btn" aria-label="Lírios do Dia, 48 euros"><img src="images/ramo-meu-dia.webp" width="800" height="1000" alt="Mão a segurar lírios vermelhos contra uma parede branca." draggable="false" loading="lazy" decoding="async"></button><span class="card-tag" aria-hidden="true">Aniversário</span><span class="card-shade"></span>
+          </li>
+        </ul>
+        <p class="stage-hint" aria-hidden="true"><span>Deslize ou arraste</span></p>
+      </div>
+      <p class="sr" id="live" aria-live="polite"></p>
+    </section>
+
+    <!-- COMO ENCOMENDAR -->
+    <section class="steps" id="como" aria-labelledby="como-h">
+      <header class="steps-head">
+        <p class="eyebrow" data-reveal="fade">Como encomendar</p>
+        <h2 id="como-h" data-reveal="words">Três passos, <em>sem carrinho.</em></h2>
+      </header>
+      <ol class="steps-list" id="steps-list">
+        <li class="step">
+          <span class="step-n" aria-hidden="true">01</span>
+          <svg class="step-ico" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><circle cx="24" cy="24" r="6"/><circle cx="24" cy="10" r="6"/><circle cx="36" cy="30" r="6"/><circle cx="12" cy="30" r="6"/></svg>
+          <h3>Escolha o ramo</h3>
+          <p>Percorra os ramos acima e fique com aquele que lhe diz alguma coisa. O preço está sempre à vista.</p>
+        </li>
+        <li class="step">
+          <span class="step-n" aria-hidden="true">02</span>
+          <svg class="step-ico" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M8 10h32v22H20l-9 8v-8H8z"/><path d="M16 19h16M16 25h10"/></svg>
+          <h3>Fale connosco</h3>
+          <p>Um toque no botão abre o WhatsApp com a mensagem já escrita, com o ramo e o preço. Só tem de enviar.</p>
+        </li>
+        <li class="step">
+          <span class="step-n" aria-hidden="true">03</span>
+          <svg class="step-ico" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M10 18h28l-3 22H13z"/><path d="M17 18v-4a7 7 0 0 1 14 0v4"/></svg>
+          <h3>Receba ou levante</h3>
+          <p>Confirmamos a disponibilidade e combinamos a recolha no atelier ou a entrega em Lisboa no próprio dia.</p>
+        </li>
+        <li class="steps-line" aria-hidden="true"><i></i></li>
+      </ol>
+    </section>
+
+    <!-- VISITAR -->
+    <section class="visit s-cream" id="visitar" aria-labelledby="visitar-h">
+      <div class="visit-copy">
+        <p class="eyebrow dark" data-reveal="fade">Visitar</p>
+        <h2 id="visitar-h" data-reveal="words">Travessa das <em>Pétalas,</em> 8</h2>
+        <p class="addr" data-reveal="fade">1200-278 Lisboa · Portugal</p>
+        <dl class="hours" data-reveal="fade">
+          <div><dt>Terça a sexta</dt><dd>10:00–19:00</dd></div>
+          <div><dt>Sábado</dt><dd>10:00–14:00</dd></div>
+          <div><dt>Domingo e segunda</dt><dd>Encerrado</dd></div>
+        </dl>
+        <p class="note" data-reveal="fade">Morada, horário e número de WhatsApp são fictícios. Esta página é só uma demonstração.</p>
+      </div>
+      <div class="map mask" data-mask>
+        <div class="mi">
+          <iframe title="Mapa aproximado no centro de Lisboa (morada fictícia)" src="https://www.openstreetmap.org/export/embed.html?bbox=-9.1485%2C38.7072%2C-9.1365%2C38.7148&amp;layer=mapnik&amp;marker=38.7106%2C-9.1427" loading="lazy" referrerpolicy="no-referrer"></iframe>
+        </div>
+      </div>
+      <a class="map-link" href="https://www.openstreetmap.org/?mlat=38.7106&amp;mlon=-9.1427#map=16/38.7106/-9.1427" rel="noopener noreferrer" target="_blank" data-cursor="link">Abrir no OpenStreetMap ↗</a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-top">
+      <p><strong>Atelier Pétala</strong> — demonstração fictícia, não é um comércio real.</p>
+      <p>Fotografias de exemplo com licença livre: <a href="https://unsplash.com/" rel="noopener noreferrer">Unsplash</a> e <a href="https://www.pexels.com/" rel="noopener noreferrer">Pexels</a>.</p>
+      <a class="totop" href="#topo" data-cursor="link">Voltar ao topo ↑</a>
+    </div>
+    <p class="foot-word" aria-hidden="true">Pétala</p>
+  </footer>
+
+  <a class="wa" id="wa" href="#" target="_blank" rel="noopener" data-cursor="link">
+    <span class="wa-ico" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.55 2 2.1 6.45 2.1 11.94c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.49 0 9.94-4.45 9.94-9.94a9.86 9.86 0 0 0-2.94-7zm-7 15.27h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.42 5.83c0 4.55-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.8-.79.97-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74 1.49.64 1.89.7 2.56.59.39-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+    </span>
+    <span class="wa-txt">Encomendar no WhatsApp</span>
+  </a>
+
+  <script src="js/gsap.min.js" defer></script>
+  <script src="js/ScrollTrigger.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

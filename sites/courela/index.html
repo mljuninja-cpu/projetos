@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1a1410">
+  <title>A Courela — hamburgueria da lezíria, em Torres Vedras</title>
+  <meta name="description" content="Hambúrgueres de vaca da lezíria do Tejo, grelhados na brasa, em Torres Vedras. Ementa, alergénios e pedidos por WhatsApp. Demonstração — não é um restaurante real.">
+  <link rel="canonical" href="https://courela-demo.pages.dev/">
+  <meta property="og:type" content="restaurant.restaurant">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:title" content="A Courela — hamburgueria da lezíria">
+  <meta property="og:description" content="Carne de produtores da lezíria, pão do dia, grelha ao momento. Em Torres Vedras.">
+  <meta property="og:image" content="https://courela-demo.pages.dev/img/og.webp">
+  <meta property="og:url" content="https://courela-demo.pages.dev/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="A Courela — hamburgueria da lezíria">
+  <meta name="twitter:description" content="Carne de produtores da lezíria, pão do dia, grelha ao momento. Em Torres Vedras.">
+  <meta name="twitter:image" content="https://courela-demo.pages.dev/img/og.webp">
+  <link rel="preload" href="fonts/outfit-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/display-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" type="image/webp" href="img/hero-sm.webp" media="(max-width: 859px)">
+  <link rel="preload" as="image" type="image/webp" href="img/hero-lg.webp" media="(min-width: 860px)">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%231a1410' width='32' height='32' rx='6'/%3E%3Ccircle cx='16' cy='18' r='7' fill='%23c45c2a'/%3E%3Cpath fill='%23d4a574' d='M10 12c3-5 9-5 12 0'/%3E%3C/svg%3E">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "A Courela",
+    "description": "Hamburgueria em Torres Vedras. Carne de produtores da lezíria do Tejo, grelhada na brasa. Demonstração com imagens geradas por IA — não é um restaurante real.",
+    "url": "https://courela-demo.pages.dev/",
+    "telephone": "+351910000100",
+    "servesCuisine": ["Hambúrgueres", "Portuguesa"],
+    "image": "https://courela-demo.pages.dev/img/og.webp",
+    "priceRange": "€€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua da Estação 9",
+      "addressLocality": "Torres Vedras",
+      "postalCode": "2560-272",
+      "addressCountry": "PT"
+    },
+    "hasMenu": "https://courela-demo.pages.dev/#ementa",
+    "acceptsReservations": "false",
+    "openingHoursSpecification": [
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday"],"opens":"12:00","closes":"15:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday"],"opens":"19:00","closes":"22:30"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"12:00","closes":"15:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"19:00","closes":"23:30"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"12:00","closes":"15:30"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#ementa">Saltar para a ementa</a>
+
+  <header class="top" id="top">
+    <a class="logo" href="#topo">A Courela</a>
+    <p class="hours" id="hours-pill" aria-live="polite">A consultar o horário…</p>
+    <nav class="nav" aria-label="Secções">
+      <a href="#ementa">Ementa</a>
+      <a href="#processo">A casa</a>
+      <a href="#onde">Onde</a>
+    </nav>
+  </header>
+
+  <main id="topo">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-visual">
+        <picture>
+          <source type="image/webp" srcset="img/hero-sm.webp" media="(max-width: 859px)">
+          <source type="image/webp" srcset="img/hero-lg.webp" media="(min-width: 860px)">
+          <img id="hero-img" src="img/hero-sm.jpg" width="800" height="1066" alt="Hambúrguer de vaca com queijo derretido, cebola confitada, tomate e rúcula, no pão tostado, num prato de ferro." fetchpriority="high" decoding="async">
+        </picture>
+      </div>
+      <div class="hero-copy">
+        <p class="kicker">Hamburgueria · Torres Vedras</p>
+        <h1 id="hero-title">Carne da lezíria,<br>no pão do dia.</h1>
+        <p class="lead">Grelhamos na brasa, ao momento, com vaca de produtores da lezíria do Tejo, queijo da região e pão de forno de Torres Vedras.</p>
+        <div class="hero-actions">
+          <a class="btn btn-ember" href="#ementa">Ver a ementa</a>
+          <a class="btn btn-ghost" id="hero-wa" href="https://wa.me/351910000100?text=Ol%C3%A1%2C%20queria%20fazer%20um%20pedido%20na%20Courela.">Pedir no WhatsApp</a>
+        </div>
+        <p class="badge">Demonstração · fotografias geradas por IA · não é um restaurante real</p>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Vaca da lezíria do Tejo</span><span>Queijo de ovelha</span><span>Pão do dia</span><span>Grelha na brasa</span><span>Hortícolas da várzea</span>
+        <span>Vaca da lezíria do Tejo</span><span>Queijo de ovelha</span><span>Pão do dia</span><span>Grelha na brasa</span><span>Hortícolas da várzea</span>
+      </div>
+    </div>
+
+    <section class="process" id="processo" aria-labelledby="process-title">
+      <div class="process-sticky" id="process-sticky">
+        <div class="process-copy">
+          <p class="kicker">Como trabalhamos</p>
+          <h2 id="process-title">Da lezíria à brasa.</h2>
+          <ol class="process-steps" id="process-steps">
+            <li class="is-on" data-step="0">
+              <span>01</span>
+              <h3>A carne</h3>
+              <p>Escolhemos vaca a produtores da lezíria do Tejo. Chega fresca, temperamos só com sal grosso e pimenta, e deixamos a brasa fazer o resto.</p>
+              <figure class="step-photo">
+                <img src="img/ingredientes-sm.webp" srcset="img/ingredientes-sm.webp 800w, img/ingredientes-lg.webp 1200w" sizes="100vw" width="1200" height="900" alt="Carne crua, tomate, cebola e queijo sobre uma tábua, prontos a ir para a grelha." loading="lazy" decoding="async">
+              </figure>
+            </li>
+            <li data-step="1">
+              <span>02</span>
+              <h3>A brasa</h3>
+              <p>A grelha está acesa quando abre a casa. Cada hambúrguer vai ao lume ao momento — não há carne à espera na chapa.</p>
+              <figure class="step-photo">
+                <img src="img/grill-sm.webp" srcset="img/grill-sm.webp 800w, img/grill-lg.webp 1200w" sizes="100vw" width="1200" height="900" alt="Dois hambúrgueres a grelhar na brasa." loading="lazy" decoding="async">
+              </figure>
+            </li>
+            <li data-step="2">
+              <span>03</span>
+              <h3>As mãos</h3>
+              <p>O pão tosta na grelha. O queijo funde em cima da carne. Montamos o hambúrguer à frente, e sai logo para a mesa ou para levar.</p>
+              <figure class="step-photo">
+                <img src="img/hands-sm.webp" srcset="img/hands-sm.webp 800w, img/hands-lg.webp 1200w" sizes="100vw" width="1200" height="900" alt="Mãos a montar um hambúrguer com queijo e cebola, junto à grelha." loading="lazy" decoding="async">
+              </figure>
+            </li>
+            <li data-step="3">
+              <span>04</span>
+              <h3>À mesa</h3>
+              <p>Uma sala pequena, de madeira e lume. Pede no balcão ou no WhatsApp, come aqui ou leva para casa — o sabor é o mesmo.</p>
+              <figure class="step-photo">
+                <img src="img/sala-sm.webp" srcset="img/sala-sm.webp 800w, img/sala-lg.webp 1200w" sizes="100vw" width="1200" height="675" alt="Sala de madeira da Courela, com um hambúrguer e batata rústica na mesa." loading="lazy" decoding="async">
+              </figure>
+            </li>
+          </ol>
+        </div>
+        <div class="process-stage" id="process-stage" aria-hidden="true">
+          <figure class="process-slide is-on" data-step="0">
+            <img src="img/ingredientes-sm.webp" srcset="img/ingredientes-sm.webp 800w, img/ingredientes-lg.webp 1200w" sizes="(min-width: 860px) 48vw, 100vw" width="1200" height="900" alt="" loading="lazy" decoding="async">
+          </figure>
+          <figure class="process-slide" data-step="1">
+            <img src="img/grill-sm.webp" srcset="img/grill-sm.webp 800w, img/grill-lg.webp 1200w" sizes="(min-width: 860px) 48vw, 100vw" width="1200" height="900" alt="" loading="lazy" decoding="async">
+          </figure>
+          <figure class="process-slide" data-step="2">
+            <img src="img/hands-sm.webp" srcset="img/hands-sm.webp 800w, img/hands-lg.webp 1200w" sizes="(min-width: 860px) 48vw, 100vw" width="1200" height="900" alt="" loading="lazy" decoding="async">
+          </figure>
+          <figure class="process-slide" data-step="3">
+            <img src="img/sala-sm.webp" srcset="img/sala-sm.webp 800w, img/sala-lg.webp 1200w" sizes="(min-width: 860px) 48vw, 100vw" width="1200" height="675" alt="" loading="lazy" decoding="async">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu" id="ementa" aria-labelledby="menu-title">
+      <header class="menu-head">
+        <p class="kicker">Ementa</p>
+        <h2 id="menu-title">O que sai da grelha.</h2>
+        <p class="menu-note">Preços em euros, com IVA. Os alergénios de cada prato estão indicados por baixo. Se tiver alguma alergia, diga-nos no pedido.</p>
+      </header>
+      <div id="menu-root"></div>
+      <p class="allergens-legend" id="allergens-legend"></p>
+    </section>
+
+    <section class="place" id="onde" aria-labelledby="place-title">
+      <div class="place-copy">
+        <p class="kicker">Onde estamos</p>
+        <h2 id="place-title">No centro de Torres Vedras.</h2>
+        <p>A Courela é uma casa pequena. Não fazemos reservas: aparece, pede no balcão ou manda mensagem. Se vier a meio da hora de ponta, o hambúrguer pode atrasar uns minutos — vai à brasa, não à chapa.</p>
+        <address>
+          <a class="place-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20da%20Esta%C3%A7%C3%A3o%209%2C%202560-272%20Torres%20Vedras" rel="noopener noreferrer" target="_blank">Rua da Estação 9, 2560-272 Torres Vedras</a>
+          <span class="place-hint">A morada é fictícia, só para esta demonstração. O link abre uma pesquisa no Google Maps.</span>
+        </address>
+        <ul class="hours-list" id="hours-list"></ul>
+        <div class="place-actions">
+          <a class="btn btn-ember" href="tel:+351910000100">Ligar 910 000 100</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/" rel="noopener noreferrer" target="_blank">Instagram<span class="mute">&nbsp;· demonstração</span></a>
+        </div>
+      </div>
+      <figure class="place-visual">
+        <img src="img/sala-sm.webp" srcset="img/sala-sm.webp 800w, img/sala-lg.webp 1200w" sizes="(min-width: 860px) 50vw, 100vw" width="1200" height="675" alt="Sala de madeira da Courela, com um hambúrguer e batata rústica em primeiro plano e a grelha acesa ao fundo." loading="lazy" decoding="async">
+      </figure>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p><strong>A Courela</strong> — demonstração de site para uma hamburgueria. As fotografias foram geradas por IA e o número, a morada e o Instagram são fictícios. Não é um restaurante real e não aceita pedidos verdadeiros.</p>
+    <p>910 000 100 · Rua da Estação 9, Torres Vedras</p>
+  </footer>
+
+  <div class="dock" id="dock">
+    <button type="button" class="dock-cart" id="dock-summary" aria-controls="cart-panel" aria-expanded="false">
+      <span id="dock-count">0 artigos</span>
+      <span id="dock-total">0,00 €</span>
+    </button>
+    <a class="btn btn-wa" id="dock-wa" href="https://wa.me/351910000100?text=Ol%C3%A1%2C%20queria%20fazer%20um%20pedido%20na%20Courela.">Pedir no WhatsApp</a>
+  </div>
+
+  <div class="cart" id="cart-panel" hidden>
+    <div class="cart-head">
+      <h2>O seu pedido</h2>
+      <button type="button" class="cart-close" id="cart-close">Fechar</button>
+    </div>
+    <ul class="cart-list" id="cart-list"></ul>
+    <p class="cart-empty" id="cart-empty">Ainda não escolheu nada. Adicione um prato na ementa.</p>
+    <p class="cart-total" id="cart-total-line" hidden>Total <strong id="cart-total">0,00 €</strong></p>
+    <a class="btn btn-wa btn-block" id="cart-wa" href="https://wa.me/351910000100?text=Ol%C3%A1%2C%20queria%20fazer%20um%20pedido%20na%20Courela.">Enviar no WhatsApp</a>
+    <p class="cart-note">A mensagem já vai com os artigos escolhidos. O número é fictício — nesta demonstração o WhatsApp abre, mas ninguém recebe o pedido.</p>
+  </div>
+
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/vendor/lenis.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

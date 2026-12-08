@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blazer de linho · Solene (demonstração)</title>
+<meta name="description" content="Página de produto com galeria, tamanhos e carrinho de demonstração. Demonstração conceptual da MJ design.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f2efea">
+<meta property="og:title" content="Blazer de linho · Solene (demonstração)">
+<meta property="og:description" content="Página de produto com galeria, tamanhos e carrinho de demonstração. Demonstração conceptual da MJ design.">
+<meta property="og:image" content="/img/hero-960.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141311'/%3E%3Ctext x='32' y='45' font-family='Georgia' font-size='40' fill='%23f2efea' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/bodoni-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=1">
+</head>
+<body class="">
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="demo-bar" role="note"><span><b>Demonstração conceptual — MJ Design</b><span class="hide-s"> · Loja fictícia, nada é vendido · Exemplo do plano Premium</span></span><a href="https://mjdesign-site.pages.dev/" rel="noopener">Ver a MJ design</a></div>
+<header class="hdr">
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span></span><span></span></button>
+  <nav class="nav" id="nav" aria-label="Principal"><a href="/loja/" aria-current="page">Loja</a><a href="/lookbook/">Lookbook</a><a href="/sobre/">Sobre</a><a href="/faq/">FAQ</a><a href="/contactos/">Contactos</a></nav>
+  <a class="logo" href="/" aria-label="Solene, início">SOLENE</a>
+  <button class="cart-btn" type="button" aria-controls="cart" aria-expanded="false"><span>Saco</span> <span class="cart-count" aria-live="polite">0</span><span class="sr"> artigos no saco</span></button>
+</header>
+<main id="conteudo">
+<section class="pdp" id="pdp" data-default="blazer-linho">
+  <div class="pdp-gal" id="pdp-gal"><img src="/img/p-blazer-480.webp" srcset="/img/p-blazer-480.webp 480w, /img/p-blazer-864.webp 864w" sizes="(min-width:900px) 50vw, 100vw" width="864" height="1152" alt="Blazer de linho areia" fetchpriority="high" decoding="async"></div>
+  <div class="pdp-info">
+    <nav class="crumbs" aria-label="Caminho"><a href="/loja/">Loja</a> / <span id="pdp-type">Casacos</span></nav>
+    <h1 class="pdp-t" id="pdp-name">Blazer de linho</h1>
+    <p class="pdp-c" id="pdp-color">Areia</p>
+    <p class="pdp-p" id="pdp-price">129 €</p>
+    <p class="pdp-d" id="pdp-desc">Corte amplo e ombro descaído, em linho lavado que ganha caráter com o uso. Para usar aberto sobre uma t-shirt ou com a calça a condizer.</p>
+    <fieldset class="sizes"><legend>Tamanho</legend><div id="pdp-sizes"></div><p class="err" id="size-err"></p></fieldset>
+    <button type="button" class="btn btn-dark btn-full" id="pdp-add">Adicionar ao saco</button>
+    <p class="pdp-demo">Demonstração: o saco funciona, mas nada é comprado.</p>
+    <div class="acc">
+      <details open><summary>Composição e corte</summary><p id="pdp-comp"></p><p id="pdp-fit"></p></details>
+      <details><summary>Cuidados</summary><p>Lavar à mão ou a 30 °C, secar na horizontal e passar a ferro a temperatura média. (Texto ilustrativo.)</p></details>
+      <details><summary>Envios e trocas</summary><p>Na loja real aqui aparecem os prazos, os portes e a política de trocas da marca. <a href="/faq/">Ver perguntas frequentes</a>.</p></details>
+    </div>
+  </div>
+</section>
+<section class="sec related"><div class="sec-head"><h2 class="h2">Combina com</h2></div><div class="rail" id="related"></div></section>
+</main>
+<footer class="ftr">
+  <div class="ftr-big" aria-hidden="true">SOLENE</div>
+  <div class="ftr-cols">
+    <div><p class="ftr-h">Loja</p><a href="/loja/?c=mulher">Mulher</a><a href="/loja/?c=homem">Homem</a><a href="/loja/?c=acessorios">Acessórios</a></div>
+    <div><p class="ftr-h">Marca</p><a href="/lookbook/">Lookbook</a><a href="/sobre/">Sobre</a></div>
+    <div><p class="ftr-h">Ajuda</p><a href="/faq/">Perguntas frequentes</a><a href="/contactos/">Contactos</a><a href="/carrinho/">Saco de compras</a></div>
+    <div class="ftr-demo"><p class="ftr-h">Demonstração</p><p>Loja fictícia criada pela <a href="https://mjdesign-site.pages.dev/" rel="noopener">MJ design</a> para mostrar o plano Premium: até oito páginas, catálogo com filtros, página de produto, carrinho de demonstração e animações avançadas. Nada aqui é vendido; produtos, preços e políticas são ilustrativos e as imagens foram geradas por IA.</p></div>
+  </div>
+</footer>
+<aside class="cart" id="cart" aria-label="Saco de compras" aria-hidden="true" inert>
+  <div class="cart-in">
+    <div class="cart-h"><p class="cart-t">O teu saco</p><button type="button" class="cart-x" aria-label="Fechar saco">×</button></div>
+    <div class="cart-items"></div>
+    <div class="cart-f"><p class="cart-sum"><span>Subtotal</span><b class="cart-total">0 €</b></p><p class="cart-note">Carrinho de demonstração: nada é comprado nem pago.</p><a class="btn btn-dark btn-full" href="/carrinho/">Ver saco e finalizar</a></div>
+  </div>
+</aside>
+<div class="cart-veil" hidden></div>
+<div class="toast" role="status" aria-live="polite"></div>
+<a class="wa-float" href="https://wa.me/351924315494?text=Ol%C3%A1!%20Vi%20a%20demo%20da%20loja%20Solene%20(plano%20Premium)%20e%20quero%20um%20site%20assim." target="_blank" rel="noopener" aria-label="WhatsApp da MJ design (demonstração)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg></a>
+<script src="/js/products.js?v=1" defer></script>
+<script src="/js/app.js?v=1" defer></script>
+</body>
+</html>

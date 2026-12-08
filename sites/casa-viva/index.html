@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Casa Viva — Entre na casa antes de a visitar</title>
+  <meta name="description" content="Casa Viva, imobiliária fictícia em Portugal. Demo com uma casa 3D interativa inspirada na Casa Bom Jesus II de Eduardo Souto de Moura.">
+  <meta name="theme-color" content="#1a1916">
+  <link rel="preload" href="fonts/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a1916'/%3E%3Cpath d='M6 20 L16 10 L26 20 V26 H6 Z' fill='%23e8e2d6'/%3E%3Crect x='14' y='20' width='4' height='6' fill='%233d4f3f'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#tour">Saltar para a casa 3D</a>
+
+  <header class="top">
+    <a class="brand" href="#topo">Casa Viva</a>
+    <nav class="nav" aria-label="Secções">
+      <a href="#tour">A casa</a>
+      <a href="#casas">Casas</a>
+      <a href="#como">Como funciona</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <p class="badge">Demonstração</p>
+  </header>
+
+  <main id="topo">
+    <section class="hero" aria-labelledby="hero-h">
+      <p class="eyebrow">Imobiliária fictícia · Portugal</p>
+      <h1 id="hero-h">Entre na casa <em>antes</em> de a visitar.</h1>
+      <p class="lead">Uma visita 3D, divisão a divisão, para sentir a luz, o betão e a escala do terraço. Esta página é uma demonstração — as casas, os preços e o WhatsApp são inventados.</p>
+      <p class="hero-actions">
+        <a class="btn btn-solid" href="#tour">Entrar na Casa da Encosta</a>
+        <a class="btn btn-ghost" href="#casas">Ver as três casas</a>
+      </p>
+    </section>
+
+    <section class="viewer" id="tour" aria-label="Visita 3D à casa">
+      <div class="stage" id="stage">
+        <canvas id="view" aria-label="Modelo 3D da casa. Arraste para orbitar. Toque numa divisão para entrar."></canvas>
+
+        <div class="fallback" id="fallback" hidden>
+          <p>O seu aparelho não conseguiu iniciar o WebGL. Aqui fica uma visita em imagens, divisão a divisão.</p>
+          <div class="gallery" id="gallery">
+            <figure><img src="images/fallback-sala.webp" width="1200" height="900" alt="Sala da casa, virada a sul, com sofá e mesa de jantar." loading="lazy"><figcaption>Sala · 58 m²</figcaption></figure>
+            <figure><img src="images/fallback-cozinha.webp" width="1200" height="900" alt="Cozinha com ilha e bancada de pedra." loading="lazy"><figcaption>Cozinha · 16 m²</figcaption></figure>
+            <figure><img src="images/fallback-quarto.webp" width="1200" height="900" alt="Quarto com cama de casal e roupeiro." loading="lazy"><figcaption>Quarto · 22 m²</figcaption></figure>
+            <figure><img src="images/fallback-wc.webp" width="1200" height="900" alt="Casa de banho com banheira." loading="lazy"><figcaption>Casa de banho · 12 m²</figcaption></figure>
+            <figure><img src="images/fallback-varanda.webp" width="1200" height="900" alt="Terraço de madeira com vista para a piscina." loading="lazy"><figcaption>Terraço · 32 m²</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="labels" id="labels"></div>
+
+        <div class="hud">
+          <p class="kicker" id="house-kicker">Casa da Encosta · Braga</p>
+          <p class="hint" id="hint">Arraste para orbitar · Toque numa divisão para entrar</p>
+          <button type="button" class="chip" id="btn-day" aria-pressed="false">Noite</button>
+        </div>
+
+        <aside class="panel" id="panel" hidden>
+          <p class="p-area" id="p-area">58 m²</p>
+          <h2 id="p-name">Sala</h2>
+          <p class="p-desc" id="p-desc"></p>
+          <a class="btn btn-solid" id="p-wa" href="#" target="_blank" rel="noopener">Quero visitar esta divisão no WhatsApp</a>
+        </aside>
+
+        <div class="tour-bar">
+          <div class="room-nav" id="room-nav" hidden>
+            <button type="button" class="icon" id="btn-prev" aria-label="Divisão anterior">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </button>
+            <button type="button" class="icon" id="btn-next" aria-label="Divisão seguinte">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </button>
+          </div>
+          <button type="button" class="chip ghost" id="btn-overview" hidden>Vista geral</button>
+        </div>
+      </div>
+      <p class="sr" id="live" aria-live="polite"></p>
+    </section>
+
+    <section class="listings" id="casas" aria-labelledby="casas-h">
+      <header class="sec-head">
+        <p class="eyebrow dark">À escolha</p>
+        <h2 id="casas-h">Três casas, <em>a mesma visita.</em></h2>
+        <p>Escolha uma casa para a ver no modelo 3D. Os acabamentos e o terreno mudam; a planta, nesta demonstração, mantém-se.</p>
+        <p class="inspire">A planta, os volumes em socalcos e os materiais (betão de cofragem, madeira, vidro, terraços e piscina) são uma <strong>interpretação original</strong> inspirada na <em>Casa Bom Jesus II</em>, em Braga, de Eduardo Souto de Moura (2007) — obra citada na distinção do Prémio Pritzker 2011 pelo betão de banda subtil. Não é uma reprodução do projecto nem das fotografias originais.</p>
+      </header>
+      <div class="cards" role="list">
+        <button type="button" class="hcard is-on" data-id="encosta" aria-pressed="true" role="listitem">
+          <span class="hcard-swatch s-encosta" aria-hidden="true"></span>
+          <span class="hcard-place">Braga</span>
+          <strong>Casa da Encosta</strong>
+          <span class="hcard-meta">T3 · 248 m²</span>
+          <span class="hcard-price">1 890 000 €</span>
+          <span class="hcard-blurb">Casa em socalcos com betão de cofragem, terraço a sul e piscina.</span>
+        </button>
+        <button type="button" class="hcard" data-id="ribeira" aria-pressed="false" role="listitem">
+          <span class="hcard-swatch s-ribeira" aria-hidden="true"></span>
+          <span class="hcard-place">Ponte de Lima</span>
+          <strong>Casa da Ribeira</strong>
+          <span class="hcard-meta">T3 · 248 m²</span>
+          <span class="hcard-price">1 460 000 €</span>
+          <span class="hcard-blurb">A mesma interpretação, com betão mais claro e madeira de tom quente.</span>
+        </button>
+        <button type="button" class="hcard" data-id="pinhal" aria-pressed="false" role="listitem">
+          <span class="hcard-swatch s-pinhal" aria-hidden="true"></span>
+          <span class="hcard-place">Guimarães</span>
+          <strong>Casa do Pinhal</strong>
+          <span class="hcard-meta">T3 · 248 m²</span>
+          <span class="hcard-price">1 280 000 €</span>
+          <span class="hcard-blurb">Versão mais terrosa, com pedra, pinhal e um pátio resguardado.</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="how" id="como" aria-labelledby="como-h">
+      <header class="sec-head light">
+        <p class="eyebrow">Como funciona</p>
+        <h2 id="como-h">Três gestos, <em>e já está dentro.</em></h2>
+      </header>
+      <ol class="steps">
+        <li>
+          <span class="n" aria-hidden="true">01</span>
+          <h3>Escolha a casa</h3>
+          <p>Encosta, ribeira ou pinhal. O modelo 3D actualiza os acabamentos e o terreno.</p>
+        </li>
+        <li>
+          <span class="n" aria-hidden="true">02</span>
+          <h3>Entre nas divisões</h3>
+          <p>Toque na sala, na cozinha, no quarto, na casa de banho ou no terraço. A câmara voa até lá e o telhado abre-se.</p>
+        </li>
+        <li>
+          <span class="n" aria-hidden="true">03</span>
+          <h3>Peça uma visita</h3>
+          <p>O botão do WhatsApp já leva o nome da divisão. Nesta demo o número é fictício — é só para mostrar o gesto.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="contact" id="contacto" aria-labelledby="contacto-h">
+      <p class="eyebrow dark">Contacto</p>
+      <h2 id="contacto-h">Fale connosco <em>no WhatsApp.</em></h2>
+      <p>Em uma casa a sério, seria por aqui que se marcava a visita. Aqui, a mensagem abre com um número de exemplo.</p>
+      <a class="btn btn-solid" href="https://wa.me/351910000000?text=Quero%20visitar%20esta%20casa%20%E2%80%93%20Casa%20da%20Encosta" target="_blank" rel="noopener">Abrir WhatsApp</a>
+      <p class="note">Número 351 910 000 000, moradas e preços são fictícios. A Casa Viva não é um comércio real. A casa 3D é uma interpretação original inspirada na Casa Bom Jesus II (Eduardo Souto de Moura, 2007), não uma réplica.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p><strong>Casa Viva</strong> — demonstração fictícia, não é um comércio real.</p>
+    <a href="#topo">Voltar ao topo ↑</a>
+    <p class="foot-word" aria-hidden="true">Viva</p>
+  </footer>
+
+  <a class="wa" id="wa" href="https://wa.me/351910000000?text=Quero%20visitar%20esta%20casa%20%E2%80%93%20Casa%20da%20Encosta" target="_blank" rel="noopener">
+    <span class="wa-ico" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.55 2 2.1 6.45 2.1 11.94c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.49 0 9.94-4.45 9.94-9.94a9.86 9.86 0 0 0-2.94-7zm-7 15.27h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.42 5.83c0 4.55-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.8-.79.97-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74 1.49.64 1.89.7 2.56.59.39-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+    </span>
+    WhatsApp
+  </a>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

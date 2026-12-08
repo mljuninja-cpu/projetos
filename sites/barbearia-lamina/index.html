@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbearia Lâmina · Demonstração conceptual MJ design</title>
+<meta name="description" content="Demonstração conceptual de um website de uma página para uma barbearia, criada pela MJ design para ilustrar o plano Starter.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d0c0a">
+<meta property="og:title" content="Barbearia Lâmina · Demonstração MJ design">
+<meta property="og:description" content="Exemplo de website de uma página (plano Starter) para uma barbearia fictícia.">
+<meta property="og:image" content="/img/hero-960.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0c0a'/%3E%3Cpath d='M20 46 44 18' stroke='%23c9a45c' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/oswald-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/img/hero-960.webp" imagesrcset="/img/hero-960.webp 960w, /img/hero-1920.webp 1920w" imagesizes="100vw">
+<link rel="stylesheet" href="/style.css?v=1">
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="demo-bar" role="note">
+  <span><b>Demonstração conceptual — MJ Design</b><span class="hide-s"> · Negócio fictício · Exemplo do plano Starter</span></span>
+  <a href="https://mjdesign-site.pages.dev/" rel="noopener">Ver a MJ design</a>
+</div>
+<header class="hdr" id="topo">
+  <a class="logo" href="#topo" aria-label="Barbearia Lâmina, início">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 25 25 7" /><circle cx="16" cy="16" r="14"/></svg>
+    <span>Lâmina<small>Barbearia</small></span>
+  </a>
+  <nav aria-label="Principal">
+    <a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#contactos">Contactos</a>
+  </nav>
+  <a class="btn btn-gold btn-s" href="#contactos">Marcar</a>
+</header>
+
+<main id="conteudo">
+<section class="hero">
+  <img class="hero-bg" src="/img/hero-960.webp" srcset="/img/hero-960.webp 960w, /img/hero-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Interior escuro de uma barbearia com cadeiras clássicas de couro e espelhos dourados" fetchpriority="high">
+  <div class="hero-in">
+    <p class="kicker">Cortes · Barba · Navalha</p>
+    <h1>Corte clássico.<br><em>Atitude</em> moderna.</h1>
+    <p class="lead">Cortes, barba e toalha quente, feitos com tempo e precisão. Marca o teu lugar na cadeira.</p>
+    <div class="hero-btns">
+      <a class="btn btn-gold" href="#contactos">Marcar corte</a>
+      <a class="btn btn-ghost" href="#servicos">Ver preços</a>
+    </div>
+  </div>
+  <a class="scroll" href="#sobre" aria-label="Descer para Sobre"><span></span></a>
+</section>
+
+<section class="sec about" id="sobre">
+  <div class="about-img r">
+    <img src="/img/beard-600.webp" srcset="/img/beard-600.webp 600w, /img/beard-900.webp 900w" sizes="(min-width:900px) 40vw, 90vw" width="864" height="1152" alt="Barbeiro a aparar uma barba com tesoura dourada e pente" loading="lazy" decoding="async">
+  </div>
+  <div class="about-txt r">
+    <p class="kicker">Sobre nós</p>
+    <h2>Um ritual,<br><em>não uma pressa.</em></h2>
+    <p>Na Lâmina cada cliente tem o seu tempo. Ouvimos o que queres, sugerimos o que te fica bem e terminamos com os detalhes que fazem a diferença: a linha da barba, a nuca limpa, o acabamento ao espelho.</p>
+    <ul class="ticks">
+      <li>Atendimento por marcação, sem filas</li>
+      <li>Navalha e toalha quente em todos os serviços de barba</li>
+      <li>Produtos de cuidado para levar para casa</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec services" id="servicos">
+  <div class="sec-head r">
+    <p class="kicker">Serviços e preços</p>
+    <h2>A tabela da casa</h2>
+  </div>
+  <div class="svc-grid">
+    <ol class="price-list r" aria-label="Lista de serviços e preços">
+      <li><span class="pn">Corte clássico</span><span class="dots" aria-hidden="true"></span><span class="pp">15 €</span><span class="pd">Tesoura e máquina, lavagem e finalização.</span></li>
+      <li><span class="pn">Fade / degradê</span><span class="dots" aria-hidden="true"></span><span class="pp">17 €</span><span class="pd">Degradê à navalha com contornos definidos.</span></li>
+      <li><span class="pn">Barba completa</span><span class="dots" aria-hidden="true"></span><span class="pp">12 €</span><span class="pd">Toalha quente, navalha e óleo de barba.</span></li>
+      <li><span class="pn">Corte + barba</span><span class="dots" aria-hidden="true"></span><span class="pp">25 €</span><span class="pd">O serviço completo, com tempo para relaxar.</span></li>
+      <li><span class="pn">Corte júnior</span><span class="dots" aria-hidden="true"></span><span class="pp">12 €</span><span class="pd">Até aos 12 anos.</span></li>
+      <li><span class="pn">Desenho / risco</span><span class="dots" aria-hidden="true"></span><span class="pp">3 €</span><span class="pd">Detalhe à navalha no corte.</span></li>
+    </ol>
+    <figure class="svc-fig r">
+      <img src="/img/fade-600.webp" srcset="/img/fade-600.webp 600w, /img/fade-900.webp 900w" sizes="(min-width:900px) 32vw, 90vw" width="864" height="1152" alt="Homem com corte fade recente e barba aparada sentado numa cadeira de barbeiro" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <p class="note r">Preços ilustrativos desta demonstração. No site real aparecem os preços da tua barbearia.</p>
+</section>
+
+<section class="strip" aria-label="Ferramentas da barbearia">
+  <img src="/img/tools-700.webp" srcset="/img/tools-700.webp 700w, /img/tools-1152.webp 1152w" sizes="100vw" width="1152" height="864" alt="Navalha, pincel de barba, tesoura, pente de madeira e óleo sobre ardósia" loading="lazy" decoding="async">
+  <p><em>Navalha afiada, mão firme.</em></p>
+</section>
+
+<section class="sec contact" id="contactos">
+  <div class="sec-head r">
+    <p class="kicker">Contactos</p>
+    <h2>Marca o teu lugar<br>na cadeira</h2>
+  </div>
+  <div class="contact-grid">
+    <div class="c-card r">
+      <h3>Horário</h3>
+      <dl class="hours">
+        <div><dt>Terça a sexta</dt><dd>09h00 – 19h30</dd></div>
+        <div><dt>Sábado</dt><dd>09h00 – 17h00</dd></div>
+        <div><dt>Domingo e segunda</dt><dd>Encerrado</dd></div>
+      </dl>
+      <p class="small">Horário ilustrativo.</p>
+    </div>
+    <div class="c-card r">
+      <h3>Onde estamos</h3>
+      <p>Aqui aparece a morada da tua barbearia, com um link direto para o Google Maps.</p>
+      <p class="small">Esta barbearia é fictícia: não tem morada nem telefone.</p>
+    </div>
+    <div class="c-card c-wa r">
+      <h3>Marcação por WhatsApp</h3>
+      <p>No site real, este botão abre uma conversa com a barbearia, com a mensagem já escrita.</p>
+      <a class="btn btn-gold" href="https://wa.me/351924315494?text=Ol%C3%A1!%20Vi%20a%20demo%20da%20Barbearia%20L%C3%A2mina%20(plano%20Starter)%20e%20quero%20um%20site%20assim." target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg><span>Falar com a MJ design</span></a>
+      <p class="small">Demonstração: este botão fala com a MJ design, não com uma barbearia.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <p class="f-logo">Lâmina<small>Barbearia</small></p>
+  <p>Demonstração conceptual criada pela <a href="https://mjdesign-site.pages.dev/" rel="noopener">MJ design</a> para mostrar o plano Starter: uma página, rápida e pensada para o telemóvel. Negócio, preços e horários fictícios; imagens geradas por IA.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/351924315494?text=Ol%C3%A1!%20Vi%20a%20demo%20da%20Barbearia%20L%C3%A2mina%20(plano%20Starter)%20e%20quero%20um%20site%20assim." target="_blank" rel="noopener" aria-label="WhatsApp da MJ design (demonstração)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg></a>
+<script>
+(()=>{const h=document.querySelector('.hdr');const on=()=>h.classList.toggle('solid',scrollY>40);on();addEventListener('scroll',on,{passive:true});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver'in window)){document.querySelectorAll('.r').forEach(e=>e.classList.add('in'));return}
+document.documentElement.classList.add('js');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.r').forEach(e=>io.observe(e));})();
+</script>
+</body>
+</html>
